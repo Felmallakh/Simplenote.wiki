@@ -1,4 +1,4 @@
-![Data-model](https://media.discordapp.net/attachments/907409069856419841/911304208794390559/data-model.png?width=1083&height=670)
+![Data-model](https://cdn.discordapp.com/attachments/868646887102775326/915517816264876042/unknown.png?width=1083&height=670)
 
 ## `Users`
 | Users | Data Type | Details |
