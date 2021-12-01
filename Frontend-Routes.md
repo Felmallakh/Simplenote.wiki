@@ -30,7 +30,7 @@ This page displays individual note with associated notebook, as well as a naviga
 * `POST /notebook/:id/notes`
 * `DELETE /notebook/:id/notes`
 * `POST /notebook/:id/notes/:id/`
-* `DELETE /questions/:id/answers/:id`
+* `DELETE /notebook/:id/notes/:id`
 
 
 
