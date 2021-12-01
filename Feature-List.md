@@ -1,8 +1,8 @@
 1. New account creation, log in, log out, and guest/demo login
 > * Users can sign up, log in, and log out.
 > * Users can use a demo log in for easy access to the site.
-> * Users can't use certain features without logging in (like ask a question or answer).
-> * Logged in users are directed to the home page displaying a profile icon with a dropdown menu of the user's info.
+> * Users can't use certain features without logging in (like creating notebooks, notes).
+> * Logged in users are directed to their notebooks.
 > * Logged out users are directed to the home page
 2. Notes
 > * Logged in users can create notes.
