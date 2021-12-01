@@ -2,6 +2,7 @@
 
 ## `Users`
 | Users | Data Type | Details |
+| --- | --- | --- |
 | id | integer | not null, PK |
 | userName| varchar(50) | not null, unique |
 | email | varchar(255) | not null, unique |
