@@ -12,7 +12,7 @@
 * User has many notes
 * User has many notebooks
 
-## `Notebooks`
+## `Notebook`
 | Notebook | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, PK |
