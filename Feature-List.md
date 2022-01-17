@@ -1,4 +1,4 @@
-1. New account creation, log in, log out, and guest/demo login
+#1. New account creation, log in, log out, and guest/demo login
 > * Users can sign up, log in, and log out.
 > * Users can use a demo log in for easy access to the site.
 > * Users can't use certain features without logging in (like creating notebooks, notes).
